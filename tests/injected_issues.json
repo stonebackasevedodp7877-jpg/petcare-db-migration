@@ -1,0 +1,53 @@
+{
+  "source_rows": {
+    "Clients": 333,
+    "Pets": 477,
+    "Bookings": 3618,
+    "Sitters": 6,
+    "Price List": 5
+  },
+  "target_rows": {
+    "client": 300,
+    "pet": 452,
+    "staff": 6,
+    "service": 5,
+    "booking": 3551,
+    "booking_pet": 4188,
+    "payment": 3011,
+    "client_phone": 306,
+    "pet_vaccination": 1217
+  },
+  "money": {
+    "booked_completed": 209306.0,
+    "paid": 196471.0
+  },
+  "issues": {
+    "B_BAD_DATE": 4,
+    "B_BAD_PRICE": 3,
+    "B_DUP_ROW": 30,
+    "B_END_BEFORE_START": 6,
+    "B_PRICE_NOT_LIST": 216,
+    "B_QTY_DERIVED": 16,
+    "B_RABIES_NOT_CURRENT": 283,
+    "B_SPECIES_SERVICE": 3,
+    "B_STATUS_INFERRED": 113,
+    "B_TEST": 2,
+    "B_TOTAL_RECALC": 58,
+    "B_UNKNOWN_CLIENT": 7,
+    "B_UNKNOWN_PET": 9,
+    "B_UNKNOWN_SITTER": 3,
+    "C_BAD_EMAIL": 6,
+    "C_BLANK": 2,
+    "C_DUP_EMAIL": 6,
+    "C_DUP_PHONE": 20,
+    "C_NO_CONTACT": 3,
+    "C_TEST": 2,
+    "P_APPROX_BIRTH": 54,
+    "P_BAD_DATE": 28,
+    "P_BAD_SPECIES": 2,
+    "P_BAD_VAX_DATE": 19,
+    "P_DUP": 15,
+    "P_KG_CONVERTED": 88,
+    "P_NO_OWNER": 8
+  }
+}
