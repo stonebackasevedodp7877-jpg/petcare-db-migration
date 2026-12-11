@@ -1,0 +1,4 @@
+# Rebuilt by run_project.sh (python/extract_legacy.py)
+data/staging/
+__pycache__/
+.DS_Store
