@@ -1,0 +1,301 @@
+client_id,first_name,last_name,phone,old_phone,email,email_status,street,city,state,zip,client_since
+1,Linh,Smith,2255550147,,linh.smith45@example.org,ok,9407 Carrollton Ave,Harahan,LA,70123,2024-02-24
+2,Nicole,Williams,5045550175,,nicole.williams12@example.net,ok,4316 Napoleon Ave,Metairie,LA,70005,2025-01-20
+3,Daniel,Joseph,5045550153,,daniel.joseph23@example.net,ok,3698 Freret St,Metairie,LA,70001,2023-05-25
+4,Karen,Gauthier,9855550148,,karen.gauthier3@example.net,ok,5052 Oak St,Gretna,LA,70056,2025-12-12
+5,Daniel,Robichaux,9855550149,,daniel.robichaux54@example.com,ok,4185 Napoleon Ave,Kenner,LA,70065,2023-09-27
+6,Brian,Davis,3375550172,,brian.davis96@example.org,ok,1749 Tchoupitoulas St,Kenner,LA,70062,2026-06-23
+7,Chris,Gauthier,2255550105,,chris.gauthier90@example.org,ok,2696 Louisiana Ave,New Orleans,LA,70119,2025-07-17
+8,Mai,Batiste,3375550120,,mai.batiste92@example.net,invalid,5431 Citrus Blvd,New Orleans,LA,70122,2024-12-16
+9,Melissa,Thibodeaux,2255550110,,,missing,8058 Esplanade Ave,Kenner,LA,70065,2025-06-28
+10,Darnell,Batiste,5045550164,,darnell.batiste92@example.org,ok,2932 Freret St,Kenner,LA,70065,2024-06-09
+11,Sandra,Simoneaux,3375550128,,sandra.simoneaux89@example.com,ok,4352 Freret St,River Ridge,LA,70123,2025-08-12
+12,Susan,Hebert,9855550108,,susan.hebert74@example.org,ok,2025 Veterans Memorial Blvd,Metairie,LA,70005,2023-05-31
+13,Jennifer,Hebert,2255550120,,jennifer.hebert29@example.net,ok,5280 Oak St,Kenner,LA,70062,2026-09-09
+14,Daniel,Miller,3375550108,,daniel.miller51@example.net,ok,9857 Orleans Ave,Gretna,LA,70053,2025-07-23
+15,Daniel,Martinez,9855550105,,daniel.martinez31@example.org,ok,7366 Veterans Memorial Blvd,Metairie,LA,70005,2025-08-28
+16,Jacques,Washington,3375550106,3375550199,jacques.washington17@example.com,ok,1108 Prytania St,New Orleans,LA,70124,2026-01-30
+17,Sarah,Pham,9855550110,,sarah.pham50@example.net,ok,3393 Veterans Memorial Blvd,Metairie,LA,70005,2024-09-05
+18,Marcus,Mitchell,3375550177,,marcus.mitchell30@example.org,ok,7435 Belle Chasse Hwy,Metairie,LA,70001,2023-03-06
+19,Remy,King,3375550165,,remy.king45@example.net,ok,1733 Louisiana Ave,Metairie,LA,70006,2023-08-14
+20,Remy,Broussard,9855550172,,remy.broussard45@example.org,ok,4798 Tchoupitoulas St,Gretna,LA,70053,2024-10-25
+21,James,Batiste,3375550174,,,missing,4192 Orleans Ave,Gretna,LA,70056,2025-09-13
+22,Donna,Ward,5045550172,,donna.ward19@example.com,ok,259 Severn Ave,Gretna,LA,70056,2024-12-27
+23,Chris,Baker,2255550153,,chris.baker49@example.org,ok,3575 Jefferson Hwy,River Ridge,LA,70123,2025-10-15
+24,Ana,Thibodeaux,9855550182,,ana.thibodeaux9@example.net,ok,6031 Jefferson Hwy,Metairie,LA,70002,2024-11-01
+25,Susan,Broussard,5045550173,,susan.broussard47@example.org,ok,7205 Orleans Ave,Gretna,LA,70056,2023-06-15
+26,Melissa,Charles,3375550134,,melissa.charles45@example.com,ok,7279 Citrus Blvd,Kenner,LA,70062,2025-07-11
+27,Sandra,Evans,3375550141,,sandra.evans26@example.net,ok,1395 Esplanade Ave,New Orleans,LA,70124,2026-09-20
+28,Barbara,Jackson,5045550138,,barbara.jackson83@example.net,ok,6801 Orleans Ave,Metairie,LA,70001,2024-07-14
+29,Donna,Collins,9855550155,,donna.collins43@example.net,ok,9606 Veterans Memorial Blvd,Kenner,LA,70065,2024-03-29
+30,Mai,Young,9855550135,,mai.young43@example.net,ok,4602 Elysian Fields Ave,River Ridge,LA,70123,2026-08-28
+31,Lisa,Roberts,9855550181,,lisa.roberts22@example.org,ok,3666 Jefferson Hwy,Metairie,LA,70001,2026-04-04
+32,Matthew,Arceneaux,3375550195,,matthew.arceneaux61@example.com,ok,7282 Orleans Ave,Metairie,LA,70002,2023-03-09
+33,Leah,Young,5045550124,,leah.young67@example.com,ok,5659 Severn Ave,New Orleans,LA,70119,2025-12-30
+34,Ashley,Cooper,9855550178,,ashley.cooper13@example.com,ok,5567 Williams Blvd,Gretna,LA,70053,2023-07-14
+35,Mark,Perez,9855550133,,mark.perez21@example.com,ok,4412 Banks St,New Orleans,LA,70124,2025-01-29
+36,Celeste,Campbell,3375550168,,celeste.campbell40@example.net,ok,4049 Tchoupitoulas St,Gretna,LA,70053,2024-06-16
+37,Amanda,Hall,5045550189,,amanda.hall27@example.org,ok,5414 Citrus Blvd,New Orleans,LA,70119,2023-10-06
+38,Michelle,Evans,3375550160,,michelle.evans27@example.org,ok,2475 Tchoupitoulas St,Harahan,LA,70123,2026-08-16
+39,Linda,Williams,3375550178,,linda.williams10@example.net,ok,1308 Citrus Blvd,River Ridge,LA,70123,2025-06-28
+40,Mary,Cooper,3375550185,,mary.cooper75@example.com,ok,1922 Esplanade Ave,Metairie,LA,70001,2023-08-27
+41,Nancy,Guidry,3375550127,,nancy.guidry59@example.com,ok,6196 Harahan Ave,Gretna,LA,70056,2026-03-16
+42,James,Collins,3375550115,,james.collins67@example.com,ok,3461 Harahan Ave,Harahan,LA,70123,2023-12-31
+43,Steven,Jackson,5045550182,,steven.jackson91@example.com,ok,5658 Citrus Blvd,Metairie,LA,70002,2026-03-13
+44,Andre,Martinez,9855550150,,andre.martinez34@example.net,ok,9059 Magazine St,New Orleans,LA,70130,2023-10-25
+45,Charles,Allen,2255550149,,charles.allen70@example.org,ok,5928 Freret St,Gretna,LA,70056,2026-05-14
+46,Claire,Martinez,2255550143,,claire.martinez31@example.org,ok,183 Jefferson Hwy,Harahan,LA,70123,2024-02-03
+47,William,Evans,9855550187,,william.evans90@example.com,ok,3425 Banks St,Gretna,LA,70053,2024-12-25
+48,Renee,Scott,2255550123,,renee.scott32@example.com,ok,592 Louisiana Ave,New Orleans,LA,70124,2023-11-01
+49,William,Jones,9855550195,,william.jones86@example.org,ok,9782 Belle Chasse Hwy,River Ridge,LA,70123,2023-09-23
+50,Sandra,Comeaux,3375550111,2255550145,sandra.comeaux98@example.org,ok,5802 Veterans Memorial Blvd,Kenner,LA,70062,2025-09-01
+51,Thomas,Turner,9855550107,,thomas.turner10@example.org,ok,3746 Banks St,River Ridge,LA,70123,2024-01-29
+52,Steven,Reed,2255550106,,,missing,247 Banks St,New Orleans,LA,70119,2024-11-12
+53,Celeste,Cook,9855550170,,celeste.cook95@example.com,ok,2923 Freret St,Gretna,LA,70053,2026-10-31
+54,Elizabeth,Mitchell,3375550123,,elizabeth.mitchell28@example.com,ok,2401 Belle Chasse Hwy,Gretna,LA,70053,2025-09-03
+55,Steven,Allen,5045550139,,steven.allen39@example.net,ok,1803 Tchoupitoulas St,Metairie,LA,70006,2026-07-25
+56,Ashley,Fontenot,2255550171,,ashley.fontenot59@example.org,ok,6126 Jefferson Hwy,River Ridge,LA,70123,2023-03-21
+57,Carol,Carter,9855550153,,carol.carter2@example.net,ok,5006 Manhattan Blvd,Kenner,LA,70065,2026-05-31
+58,Sarah,Bailey,2255550146,,sarah.bailey17@example.com,ok,602 Williams Blvd,Gretna,LA,70053,2023-04-09
+59,Ana,Cooper,9855550121,,ana.cooper24@example.com,ok,4130 Harahan Ave,Harahan,LA,70123,2024-03-19
+60,Darnell,Robichaux,9855550122,,darnell.robichaux66@example.net,ok,3334 Belle Chasse Hwy,Harahan,LA,70123,2025-11-03
+61,Charles,Howard,3375550142,,charles.howard19@example.org,ok,6073 Freret St,Harahan,LA,70123,2023-05-15
+62,Mark,Williams,9855550171,,mark.williams78@example.org,ok,4535 Veterans Memorial Blvd,Gretna,LA,70053,2026-01-18
+63,Elizabeth,Scott,9855550138,,elizabeth.scott94@example.org,ok,2435 Orleans Ave,Metairie,LA,70002,2026-07-15
+64,Luis,Boudreaux,5045550147,,luis.boudreaux38@example.com,invalid,894 Orleans Ave,New Orleans,LA,70119,2025-11-10
+65,Ashley,Hall,9855550144,,ashley.hall87@example.net,ok,1669 Prytania St,Kenner,LA,70062,2025-07-25
+66,Chris,Arceneaux,3375550169,,chris.arceneaux49@example.com,ok,872 Belle Chasse Hwy,Harahan,LA,70123,2024-06-19
+67,Luis,Charles,9855550104,,luis.charles87@example.org,ok,4197 Esplanade Ave,River Ridge,LA,70123,2024-04-27
+68,Michelle,Gauthier,5045550104,,michelle.gauthier11@example.org,ok,2717 Prytania St,Harahan,LA,70123,2024-01-18
+69,Renee,Rogers,5045550176,9855550112,renee.rogers18@example.org,ok,3455 Elysian Fields Ave,River Ridge,LA,70123,2023-07-28
+70,Nancy,Martinez,2255550195,,nancy.martinez42@example.org,ok,4953 Carrollton Ave,River Ridge,LA,70123,2024-10-25
+71,Chris,Nguyen,3375550116,,chris.nguyen13@example.net,ok,3306 Louisiana Ave,Kenner,LA,70062,2024-06-17
+72,Lisa,Jackson,2255550136,,lisa.jackson82@example.com,ok,6550 Belle Chasse Hwy,Metairie,LA,70006,2026-08-28
+73,Omar,Simoneaux,9855550157,,omar.simoneaux1@example.org,ok,6875 Prytania St,New Orleans,LA,70115,2026-10-09
+74,Mary,Davis,2255550102,,mary.davis16@example.com,ok,9155 Severn Ave,Gretna,LA,70053,2024-02-20
+75,Melissa,Batiste,9855550173,,,missing,3885 Veterans Memorial Blvd,Metairie,LA,70002,2023-04-30
+76,Daniel,King,2255550109,,daniel.king48@example.com,ok,841 Prytania St,Gretna,LA,70053,2023-05-23
+77,Leah,Garcia,5045550196,,leah.garcia89@example.com,ok,2384 Esplanade Ave,Gretna,LA,70056,2024-10-23
+78,Josh,Hall,2255550131,,josh.hall5@example.org,ok,9402 Tchoupitoulas St,Gretna,LA,70056,2025-05-21
+79,Huy,Williams,5045550188,5045550178,huy.williams68@example.com,ok,4424 Louisiana Ave,Metairie,LA,70006,2024-08-13
+80,Elizabeth,Murphy,2255550117,,elizabeth.murphy48@example.org,ok,1319 Oak St,Harahan,LA,70123,2025-02-01
+81,Joseph,Jones,2255550190,,joseph.jones45@example.net,ok,1007 Jefferson Hwy,Gretna,LA,70056,2023-07-08
+82,Pierre,Charles,3375550145,,pierre.charles44@example.net,ok,9495 Williams Blvd,New Orleans,LA,70119,2023-08-02
+83,John,Boudreaux,3375550129,,john.boudreaux52@example.org,ok,1470 Magazine St,River Ridge,LA,70123,2023-06-21
+84,Anthony,Gauthier,5045550184,,,missing,6531 Banks St,Kenner,LA,70062,2025-07-01
+85,William,Simoneaux,5045550145,,william.simoneaux92@example.net,invalid,6942 Freret St,New Orleans,LA,70122,2025-07-08
+86,Ana,Hebert,9855550143,,ana.hebert75@example.org,ok,8150 Tchoupitoulas St,River Ridge,LA,70123,2026-05-12
+87,Melissa,Roberts,9855550152,,melissa.roberts28@example.org,ok,2683 Veterans Memorial Blvd,Gretna,LA,70056,2024-12-22
+88,Brian,Baker,3375550114,,brian.baker53@example.net,ok,4428 Elysian Fields Ave,River Ridge,LA,70123,2024-11-11
+89,Melissa,Mitchell,2255550138,,melissa.mitchell52@example.org,ok,5829 Elysian Fields Ave,Metairie,LA,70002,2025-08-08
+90,Monique,Rivera,9855550117,,monique.rivera1@example.com,ok,2743 Citrus Blvd,Metairie,LA,70002,2024-09-26
+91,Ethan,Smith,9855550129,,ethan.smith99@example.org,ok,7235 Louisiana Ave,Kenner,LA,70065,2024-07-20
+92,Chris,Stewart,9855550124,,chris.stewart77@example.org,ok,7024 Citrus Blvd,Kenner,LA,70062,2026-04-18
+93,Steven,Fontenot,5045550130,,steven.fontenot4@example.net,ok,1225 Freret St,River Ridge,LA,70123,2023-12-27
+94,Anthony,Miller,2255550166,,anthony.miller4@example.net,ok,9884 Tchoupitoulas St,River Ridge,LA,70123,2023-10-20
+95,Josh,Stewart,5045550115,,josh.stewart42@example.org,ok,7421 Williams Blvd,River Ridge,LA,70123,2026-09-15
+96,Charles,Williams,9855550116,,charles.williams56@example.net,ok,5200 Jefferson Hwy,Gretna,LA,70053,2026-07-20
+97,Leah,Broussard,2255550165,,leah.broussard53@example.com,ok,4686 Jefferson Hwy,Metairie,LA,70006,2025-01-25
+98,Huy,Joseph,3375550124,,huy.joseph52@example.net,ok,7932 Veterans Memorial Blvd,River Ridge,LA,70123,2023-10-12
+99,John,Guidry,2255550103,,john.guidry37@example.com,ok,6248 Veterans Memorial Blvd,Metairie,LA,70005,2026-04-19
+100,Thomas,Stewart,2255550184,,thomas.stewart45@example.com,ok,4862 Carrollton Ave,Kenner,LA,70065,2023-03-28
+101,Steven,Pierre,9855550100,,steven.pierre23@example.net,ok,8491 Elysian Fields Ave,Harahan,LA,70123,2025-07-25
+102,Pierre,Ward,9855550111,,pierre.ward86@example.org,ok,3642 Belle Chasse Hwy,Gretna,LA,70056,2025-05-24
+103,Omar,Pham,9855550166,,omar.pham85@example.net,ok,8156 Tchoupitoulas St,Harahan,LA,70123,2025-08-26
+104,Mark,King,5045550102,,mark.king77@example.org,ok,336 Jefferson Hwy,New Orleans,LA,70124,2026-01-10
+105,Jennifer,Robichaux,9855550115,,jennifer.robichaux19@example.net,ok,7070 Veterans Memorial Blvd,New Orleans,LA,70119,2026-08-28
+106,Tanya,Wright,2255550169,,tanya.wright7@example.com,ok,319 Jefferson Hwy,Kenner,LA,70065,2025-09-20
+107,Daniel,Young,9855550136,,daniel.young71@example.net,ok,1250 Carrollton Ave,New Orleans,LA,70118,2025-06-06
+108,Tran,Joseph,9855550113,,tran.joseph45@example.com,ok,2832 Elysian Fields Ave,Harahan,LA,70123,2026-03-10
+109,Linh,Ward,5045550132,,linh.ward50@example.org,ok,9598 Prytania St,Metairie,LA,70006,2026-08-29
+110,Carol,Green,9855550185,,carol.green66@example.net,ok,1502 Esplanade Ave,Harahan,LA,70123,2026-08-09
+111,John,Pierre,2255550124,,john.pierre32@example.org,ok,9623 Citrus Blvd,Kenner,LA,70062,2026-03-21
+112,William,Edwards,3375550109,,william.edwards79@example.org,ok,3860 Prytania St,New Orleans,LA,70115,2024-08-24
+113,Linh,Lewis,3375550176,,linh.lewis61@example.org,ok,6549 Esplanade Ave,Metairie,LA,70002,2023-11-19
+114,Nancy,Rivera,2255550108,,nancy.rivera39@example.com,ok,1184 Banks St,New Orleans,LA,70118,2025-03-24
+115,Emily,Green,9855550183,,emily.green14@example.org,ok,7861 Elysian Fields Ave,New Orleans,LA,70130,2024-02-21
+116,Susan,Hall,3375550171,,susan.hall84@example.com,ok,260 Harahan Ave,Harahan,LA,70123,2025-11-10
+117,Remy,Le,3375550135,,remy.le92@example.net,ok,5470 Williams Blvd,Harahan,LA,70123,2025-02-24
+118,John,Davis,5045550141,,john.davis33@example.net,ok,2469 Williams Blvd,Harahan,LA,70123,2023-11-24
+119,Patricia,Garcia,5045550117,,patricia.garcia37@example.org,ok,7069 Veterans Memorial Blvd,Metairie,LA,70005,2024-08-19
+120,Daniel,Parker,2255550104,,daniel.parker40@example.net,ok,621 Banks St,Harahan,LA,70123,2024-02-06
+121,Amanda,Thibodeaux,9855550159,,amanda.thibodeaux65@example.net,invalid,4315 Esplanade Ave,Gretna,LA,70056,2024-08-08
+122,Susan,Miller,3375550101,,susan.miller14@example.com,ok,178 Belle Chasse Hwy,New Orleans,LA,70130,2026-05-20
+123,Marcus,Cox,3375550118,,marcus.cox37@example.org,ok,4705 Jefferson Hwy,New Orleans,LA,70124,2023-04-01
+124,Ashley,Martinez,5045550169,,ashley.martinez20@example.net,ok,3600 Napoleon Ave,Harahan,LA,70123,2025-12-09
+125,Betty,Bailey,3375550126,,betty.bailey87@example.net,ok,2962 Manhattan Blvd,Metairie,LA,70006,2023-11-14
+126,Barbara,Comeaux,9855550190,,barbara.comeaux88@example.org,ok,4214 Oak St,Gretna,LA,70056,2024-06-20
+127,Anthony,Boudreaux,3375550155,,anthony.boudreaux75@example.com,ok,1203 Williams Blvd,Metairie,LA,70002,2026-06-14
+128,Tanya,Tran,3375550197,,tanya.tran79@example.com,ok,9604 Severn Ave,Gretna,LA,70056,2024-12-08
+129,Carol,Collins,9855550109,,carol.collins49@example.org,ok,2402 Orleans Ave,Harahan,LA,70123,2026-02-08
+130,Omar,Scott,3375550131,,omar.scott55@example.net,ok,2405 Belle Chasse Hwy,Gretna,LA,70056,2026-07-20
+131,Omar,Richardson,5045550123,,omar.richardson12@example.com,ok,5353 Louisiana Ave,Metairie,LA,70006,2026-10-11
+132,Celeste,Bailey,5045550199,,celeste.bailey52@example.org,ok,8013 Orleans Ave,Kenner,LA,70062,2026-08-04
+133,Linda,Lewis,5045550157,,,missing,9404 Citrus Blvd,Harahan,LA,70123,2024-12-31
+134,Nicole,Roberts,5045550129,,nicole.roberts62@example.com,ok,8815 Prytania St,New Orleans,LA,70118,2024-08-04
+135,Andrew,Johnson,5045550106,,andrew.johnson10@example.net,ok,8929 Tchoupitoulas St,Harahan,LA,70123,2024-10-31
+136,Matthew,Howard,9855550167,,matthew.howard16@example.com,ok,9624 Louisiana Ave,New Orleans,LA,70119,2023-09-11
+137,Emily,Turner,3375550170,,emily.turner93@example.com,ok,7400 Citrus Blvd,Gretna,LA,70053,2023-03-15
+138,Marcus,Wright,5045550110,,marcus.wright60@example.com,ok,8945 Elysian Fields Ave,Harahan,LA,70123,2024-02-09
+139,Richard,Morris,5045550126,,richard.morris67@example.net,ok,8993 Carrollton Ave,Harahan,LA,70123,2024-07-21
+140,Josh,Robichaux,5045550193,,josh.robichaux12@example.net,ok,4195 Oak St,River Ridge,LA,70123,2024-09-29
+141,Josh,Arceneaux,9855550126,,josh.arceneaux78@example.org,ok,4216 Esplanade Ave,Kenner,LA,70062,2025-03-18
+142,Monique,Richardson,3375550139,,monique.richardson14@example.org,ok,6265 Louisiana Ave,Harahan,LA,70123,2025-06-10
+143,Michelle,Smith,2255550137,,michelle.smith55@example.com,ok,4608 Citrus Blvd,New Orleans,LA,70130,2026-06-30
+144,Kevin,Washington,3375550140,,kevin.washington71@example.org,ok,6811 Orleans Ave,Harahan,LA,70123,2026-10-28
+145,Claire,Jackson,9855550125,,claire.jackson1@example.com,ok,8487 Esplanade Ave,Harahan,LA,70123,2023-09-14
+146,Brian,Broussard,2255550196,,brian.broussard36@example.net,ok,6104 Prytania St,New Orleans,LA,70124,2025-01-07
+147,James,Miller,5045550190,,james.miller49@example.com,ok,8324 Harahan Ave,Metairie,LA,70001,2026-01-08
+148,Remy,Rogers,2255550186,,remy.rogers43@example.org,ok,815 Elysian Fields Ave,River Ridge,LA,70123,2024-11-14
+149,Claire,Turner,5045550134,,claire.turner22@example.com,ok,5447 Louisiana Ave,Gretna,LA,70053,2023-07-29
+150,Matthew,Davis,9855550191,,,missing,9192 Carrollton Ave,River Ridge,LA,70123,2025-06-21
+151,Sarah,Hebert,5045550185,,,missing,2780 Veterans Memorial Blvd,Gretna,LA,70053,2023-05-10
+152,Andrew,Harris,3375550164,,andrew.harris39@example.net,ok,7575 Citrus Blvd,Gretna,LA,70053,2025-02-18
+153,Leah,Phillips,2255550118,,leah.phillips89@example.com,ok,7167 Magazine St,Gretna,LA,70053,2023-12-18
+154,Michelle,Bailey,2255550161,,michelle.bailey25@example.com,ok,2241 Citrus Blvd,Gretna,LA,70053,2025-11-18
+155,Huy,Garcia,2255550151,,huy.garcia30@example.com,ok,4371 Banks St,River Ridge,LA,70123,2023-11-28
+156,Marcus,Guidry,2255550152,,marcus.guidry86@example.com,ok,8982 Veterans Memorial Blvd,Kenner,LA,70062,2026-03-08
+157,David,Young,2255550183,,david.young89@example.org,ok,7317 Banks St,River Ridge,LA,70123,2025-02-02
+158,Remy,Harris,9855550194,,remy.harris28@example.com,ok,3055 Severn Ave,Harahan,LA,70123,2024-03-27
+159,Nicole,King,2255550139,,nicole.king85@example.net,ok,3496 Williams Blvd,Metairie,LA,70006,2026-06-20
+160,Richard,Le,3375550143,,richard.le60@example.net,ok,9072 Orleans Ave,River Ridge,LA,70123,2023-05-22
+161,Kevin,Bailey,9855550176,,kevin.bailey75@example.org,ok,9246 Williams Blvd,Harahan,LA,70123,2024-07-21
+162,Renee,Lewis,2255550140,,renee.lewis50@example.com,ok,5381 Banks St,New Orleans,LA,70115,2025-12-04
+163,Kimberly,Broussard,3375550166,,kimberly.broussard97@example.net,ok,9607 Prytania St,River Ridge,LA,70123,2024-02-28
+164,Barbara,Boudreaux,9855550177,,barbara.boudreaux75@example.org,invalid,4826 Orleans Ave,River Ridge,LA,70123,2024-10-01
+165,Remy,Stewart,2255550198,,remy.stewart37@example.org,ok,9657 Williams Blvd,Harahan,LA,70123,2025-11-22
+166,Ana,Davis,9855550127,,ana.davis52@example.net,ok,4298 Napoleon Ave,Harahan,LA,70123,2023-06-19
+167,Celeste,Nelson,3375550122,,celeste.nelson20@example.net,ok,5629 Louisiana Ave,River Ridge,LA,70123,2025-01-05
+168,Carol,Le,2255550121,,carol.le3@example.net,ok,1116 Tchoupitoulas St,Harahan,LA,70123,2026-09-10
+169,Ashley,Pham,2255550111,,ashley.pham34@example.org,ok,8381 Jefferson Hwy,River Ridge,LA,70123,2025-06-06
+170,Kevin,Charles,3375550161,,kevin.charles80@example.org,ok,2553 Severn Ave,Metairie,LA,70001,2023-03-18
+171,Charles,Tran,5045550101,,charles.tran91@example.net,ok,9188 Freret St,Metairie,LA,70002,2023-11-02
+172,Pierre,Bell,3375550103,,pierre.bell69@example.net,ok,152 Prytania St,Gretna,LA,70053,2026-02-25
+173,Emily,Parker,5045550156,,emily.parker45@example.org,ok,3772 Veterans Memorial Blvd,New Orleans,LA,70124,2025-08-17
+174,Sarah,Baker,9855550146,,sarah.baker24@example.org,ok,8639 Oak St,Harahan,LA,70123,2023-04-29
+175,William,Arceneaux,2255550130,,william.arceneaux9@example.org,ok,8354 Napoleon Ave,River Ridge,LA,70123,2024-01-15
+176,Robert,Johnson,9855550139,,robert.johnson85@example.com,ok,4571 Belle Chasse Hwy,Metairie,LA,70006,2024-08-05
+177,Renee,Pierre,9855550174,,renee.pierre99@example.net,ok,9191 Orleans Ave,New Orleans,LA,70124,2026-03-17
+178,Elizabeth,Carter,9855550161,,elizabeth.carter71@example.com,ok,1877 Elysian Fields Ave,Gretna,LA,70053,2024-02-20
+179,Michelle,Howard,2255550159,,michelle.howard99@example.net,ok,5821 Orleans Ave,Harahan,LA,70123,2026-09-26
+180,Carol,Comeaux,5045550160,,carol.comeaux44@example.net,ok,9363 Williams Blvd,River Ridge,LA,70123,2023-04-20
+181,Michelle,Comeaux,9855550156,,michelle.comeaux15@example.com,ok,7812 Williams Blvd,River Ridge,LA,70123,2025-12-12
+182,Sandra,Thibodeaux,3375550190,,sandra.thibodeaux74@example.org,ok,3993 Veterans Memorial Blvd,Metairie,LA,70001,2023-04-12
+183,Lisa,Rogers,9855550162,,lisa.rogers17@example.org,ok,471 Carrollton Ave,Metairie,LA,70002,2026-04-04
+184,Thomas,Fontenot,2255550101,,thomas.fontenot2@example.com,ok,783 Banks St,Kenner,LA,70065,2024-04-07
+185,Mary,Bailey,5045550191,,mary.bailey66@example.net,ok,5403 Magazine St,New Orleans,LA,70130,2024-04-21
+186,Karen,Mitchell,2255550100,,karen.mitchell14@example.com,ok,3267 Tchoupitoulas St,River Ridge,LA,70123,2025-06-03
+187,Barbara,Scott,5045550142,,barbara.scott12@example.org,ok,3972 Magazine St,River Ridge,LA,70123,2026-09-11
+188,James,Hall,3375550175,,james.hall89@example.org,ok,5853 Harahan Ave,Metairie,LA,70006,2023-06-29
+189,Melissa,Richardson,3375550194,,melissa.richardson90@example.com,ok,468 Banks St,Harahan,LA,70123,2026-06-27
+190,Celeste,Stewart,2255550164,,,missing,1711 Esplanade Ave,New Orleans,LA,70130,2026-08-04
+191,Nicole,Campbell,2255550133,,nicole.campbell92@example.net,ok,1673 Tchoupitoulas St,Harahan,LA,70123,2026-03-22
+192,Nicole,Tran,9855550130,,nicole.tran77@example.com,ok,201 Oak St,Kenner,LA,70062,2024-07-19
+193,David,Smith,3375550162,,david.smith76@example.com,ok,4476 Severn Ave,New Orleans,LA,70130,2024-08-17
+194,Omar,Gauthier,2255550155,,omar.gauthier27@example.org,ok,856 Banks St,Metairie,LA,70005,2025-03-01
+195,Anthony,Murphy,9855550180,,anthony.murphy77@example.com,ok,5242 Prytania St,Harahan,LA,70123,2024-07-30
+196,Darnell,Jackson,9855550120,,,missing,2975 Oak St,New Orleans,LA,70130,2025-07-23
+197,Leah,Perez,3375550119,,leah.perez31@example.net,ok,2795 Tchoupitoulas St,New Orleans,LA,70119,2024-02-23
+198,Andrew,Roberts,2255550158,,andrew.roberts49@example.org,ok,2155 Elysian Fields Ave,New Orleans,LA,70130,2026-09-06
+199,Elizabeth,Bell,3375550189,,elizabeth.bell18@example.org,ok,6441 Elysian Fields Ave,Harahan,LA,70123,2023-07-09
+200,Chris,Lewis,5045550183,,chris.lewis66@example.com,ok,7187 Oak St,New Orleans,LA,70124,2024-08-29
+201,Paul,Cook,3375550179,,paul.cook74@example.com,ok,4306 Belle Chasse Hwy,Harahan,LA,70123,2026-04-27
+202,Donna,Melancon,9855550151,,donna.melancon13@example.org,ok,9635 Veterans Memorial Blvd,Gretna,LA,70056,2026-05-03
+203,David,Melancon,9855550198,,david.melancon27@example.net,ok,3230 Williams Blvd,New Orleans,LA,70122,2024-11-29
+204,Luis,Melancon,3375550150,,luis.melancon10@example.net,ok,4621 Banks St,Gretna,LA,70053,2026-08-30
+205,Jessica,Campbell,2255550150,,jessica.campbell62@example.com,ok,7135 Oak St,Harahan,LA,70123,2024-07-03
+206,Karen,Murphy,5045550135,,,missing,9585 Harahan Ave,Kenner,LA,70065,2024-07-22
+207,Tran,Washington,3375550167,,,missing,3559 Belle Chasse Hwy,Metairie,LA,70005,2024-11-16
+208,Matthew,Hebert,9855550160,,matthew.hebert21@example.com,ok,5668 Tchoupitoulas St,New Orleans,LA,70130,2026-05-08
+209,Linda,Garcia,5045550179,,linda.garcia98@example.org,ok,6782 Banks St,Gretna,LA,70053,2023-11-28
+210,Michael,Evans,3375550191,,michael.evans1@example.net,ok,4647 Napoleon Ave,Kenner,LA,70062,2023-04-19
+211,Carol,Charles,9855550197,,carol.charles28@example.net,ok,1828 Jefferson Hwy,Gretna,LA,70056,2026-03-25
+212,Mark,Young,9855550131,,mark.young41@example.com,ok,361 Jefferson Hwy,New Orleans,LA,70115,2025-02-19
+213,Donna,Stewart,5045550118,,donna.stewart68@example.com,ok,6637 Tchoupitoulas St,Harahan,LA,70123,2024-02-27
+214,Andre,Young,9855550147,,andre.young86@example.org,ok,184 Tchoupitoulas St,Kenner,LA,70065,2023-03-11
+215,Carol,Perez,5045550136,,carol.perez58@example.net,ok,8567 Magazine St,Gretna,LA,70056,2024-12-18
+216,Robert,Charles,5045550114,,robert.charles73@example.org,ok,3897 Williams Blvd,Gretna,LA,70053,2026-03-12
+217,Nancy,Melancon,2255550122,,nancy.melancon89@example.com,ok,5961 Jefferson Hwy,River Ridge,LA,70123,2025-04-11
+218,Monique,Comeaux,9855550119,,,missing,3158 Tchoupitoulas St,Kenner,LA,70062,2025-03-22
+219,Barbara,Phillips,3375550146,,barbara.phillips29@example.com,ok,6240 Elysian Fields Ave,New Orleans,LA,70119,2026-01-02
+220,Brian,Hall,5045550198,,brian.hall77@example.net,ok,2840 Belle Chasse Hwy,Kenner,LA,70062,2024-08-28
+221,Marcus,King,5045550162,,marcus.king93@example.com,ok,2805 Severn Ave,Harahan,LA,70123,2025-02-26
+222,Marcus,Phillips,2255550114,,marcus.phillips12@example.com,ok,4153 Magazine St,River Ridge,LA,70123,2024-08-03
+223,Melissa,Parker,5045550174,,melissa.parker76@example.com,ok,9038 Louisiana Ave,Gretna,LA,70053,2026-01-31
+224,Brian,King,3375550100,,brian.king47@example.org,ok,3379 Louisiana Ave,Metairie,LA,70005,2026-01-17
+225,Elizabeth,Pierre,2255550172,,elizabeth.pierre19@example.com,ok,9765 Harahan Ave,Kenner,LA,70065,2024-09-13
+226,Kimberly,Baker,5045550120,,kimberly.baker64@example.com,ok,6284 Louisiana Ave,New Orleans,LA,70115,2023-12-13
+227,Andre,Broussard,5045550161,,andre.broussard44@example.net,ok,4213 Freret St,Kenner,LA,70062,2023-05-07
+228,Sarah,Washington,9855550123,,sarah.washington27@example.com,ok,3670 Carrollton Ave,Kenner,LA,70065,2025-07-18
+229,John,Cook,9855550142,,john.cook89@example.com,ok,2572 Orleans Ave,Gretna,LA,70056,2026-02-13
+230,Ashley,Joseph,9855550158,,ashley.joseph8@example.net,ok,9339 Banks St,Gretna,LA,70053,2026-02-08
+231,Andre,Cook,5045550195,,andre.cook95@example.com,ok,2830 Severn Ave,Harahan,LA,70123,2024-10-04
+232,Thomas,Bailey,3375550152,,thomas.bailey90@example.com,ok,6620 Louisiana Ave,Gretna,LA,70053,2023-12-27
+233,Michelle,Stewart,5045550171,,michelle.stewart41@example.com,ok,384 Jefferson Hwy,Gretna,LA,70056,2026-07-17
+234,Mai,Collins,3375550163,,mai.collins46@example.net,ok,6328 Banks St,Harahan,LA,70123,2023-05-10
+235,Ana,Broussard,9855550199,,ana.broussard74@example.org,ok,2930 Esplanade Ave,Gretna,LA,70053,2023-06-29
+236,Thomas,Hall,5045550111,,thomas.hall34@example.net,ok,2742 Elysian Fields Ave,River Ridge,LA,70123,2025-08-02
+237,Michael,Bell,2255550128,,michael.bell22@example.com,ok,525 Belle Chasse Hwy,Kenner,LA,70065,2024-06-19
+238,Omar,Morris,3375550196,,omar.morris41@example.org,ok,298 Veterans Memorial Blvd,Harahan,LA,70123,2025-03-17
+239,Monique,Mitchell,9855550141,,monique.mitchell56@example.net,ok,7292 Veterans Memorial Blvd,Kenner,LA,70065,2024-05-16
+240,Thomas,Rivera,2255550177,,thomas.rivera72@example.org,ok,4428 Magazine St,New Orleans,LA,70122,2023-07-12
+241,Celeste,Smith,2255550179,,celeste.smith8@example.org,ok,952 Williams Blvd,Gretna,LA,70056,2023-12-14
+242,Jennifer,Charles,5045550148,,jennifer.charles12@example.org,ok,3327 Louisiana Ave,New Orleans,LA,70115,2025-01-14
+243,Ana,Nguyen,2255550160,,ana.nguyen33@example.com,ok,2354 Magazine St,Metairie,LA,70002,2025-01-18
+244,Luis,Jones,2255550174,,luis.jones90@example.org,ok,8992 Tchoupitoulas St,New Orleans,LA,70115,2025-03-05
+245,Mai,Phillips,5045550186,,mai.phillips94@example.com,ok,8321 Magazine St,New Orleans,LA,70119,2024-03-20
+246,Monique,Cox,2255550193,,monique.cox15@example.org,ok,5203 Banks St,New Orleans,LA,70115,2024-11-11
+247,Robert,Melancon,5045550121,,robert.melancon56@example.net,ok,386 Williams Blvd,New Orleans,LA,70118,2025-03-16
+248,Mai,Evans,5045550100,,mai.evans84@example.org,ok,2328 Carrollton Ave,Harahan,LA,70123,2025-08-11
+249,Daniel,Tran,3375550112,,daniel.tran88@example.net,ok,3507 Severn Ave,Kenner,LA,70065,2026-03-30
+250,Andre,Boudreaux,2255550154,,andre.boudreaux3@example.com,ok,242 Carrollton Ave,Harahan,LA,70123,2026-05-02
+251,Andre,Cooper,2255550113,,andre.cooper16@example.net,ok,546 Veterans Memorial Blvd,Gretna,LA,70053,2026-01-12
+252,Huy,King,9855550132,,,missing,8902 Prytania St,New Orleans,LA,70124,2023-06-23
+253,Emily,Cook,2255550185,,emily.cook99@example.net,ok,5573 Carrollton Ave,Kenner,LA,70065,2025-12-16
+254,Jacques,Collins,3375550180,,,missing,8797 Orleans Ave,Harahan,LA,70123,2026-07-02
+255,Steven,Garcia,9855550192,,steven.garcia42@example.com,ok,8488 Oak St,Metairie,LA,70005,2023-03-25
+256,Mary,Broussard,2255550141,,mary.broussard99@example.com,ok,9020 Citrus Blvd,Gretna,LA,70053,2024-01-18
+257,Jennifer,Smith,5045550116,,jennifer.smith42@example.org,ok,1825 Tchoupitoulas St,New Orleans,LA,70122,2024-05-15
+258,Andre,Lewis,5045550131,,andre.lewis86@example.net,ok,7766 Williams Blvd,New Orleans,LA,70122,2025-11-01
+259,Josh,King,9855550196,,josh.king26@example.net,ok,2153 Tchoupitoulas St,New Orleans,LA,70124,2025-07-30
+260,John,Mitchell,9855550101,,john.mitchell74@example.org,ok,781 Harahan Ave,Kenner,LA,70062,2026-06-19
+261,Richard,Garcia,2255550189,3375550105,richard.garcia96@example.com,ok,2992 Citrus Blvd,Gretna,LA,70056,2024-03-31
+262,Mai,Scott,3375550110,,mai.scott86@example.com,ok,9666 Severn Ave,Metairie,LA,70006,2024-04-08
+263,Amanda,Wright,3375550184,,amanda.wright63@example.net,ok,5297 Citrus Blvd,Kenner,LA,70062,2024-12-17
+264,Robert,Martinez,9855550103,,robert.martinez63@example.org,ok,5132 Oak St,Harahan,LA,70123,2024-04-14
+265,Brian,Wright,3375550156,,brian.wright39@example.org,ok,1849 Citrus Blvd,New Orleans,LA,70130,2024-10-10
+266,Daniel,Washington,2255550192,,daniel.washington23@example.org,ok,1789 Manhattan Blvd,Metairie,LA,70005,2025-06-27
+267,Melissa,Robichaux,5045550163,,melissa.robichaux4@example.com,ok,2634 Banks St,River Ridge,LA,70123,2025-09-24
+268,Jennifer,Tran,2255550175,,jennifer.tran84@example.net,ok,6676 Orleans Ave,River Ridge,LA,70123,2026-03-29
+269,Ethan,Perez,9855550186,,ethan.perez99@example.com,ok,9313 Carrollton Ave,Gretna,LA,70053,2023-07-02
+270,Mai,Perez,3375550144,,mai.perez34@example.com,ok,4891 Jefferson Hwy,Kenner,LA,70062,2023-05-31
+271,Ashley,Baker,2255550148,,ashley.baker77@example.net,ok,8248 Louisiana Ave,Harahan,LA,70123,2025-01-30
+272,Josh,Mitchell,3375550154,,josh.mitchell23@example.org,ok,8013 Banks St,New Orleans,LA,70115,2024-01-27
+273,James,Tran,9855550193,,james.tran66@example.org,ok,9186 Banks St,Harahan,LA,70123,2024-02-12
+274,Betty,Edwards,2255550144,,betty.edwards3@example.org,ok,5400 Freret St,Gretna,LA,70053,2024-04-26
+275,David,Parker,9855550128,,david.parker93@example.org,ok,8763 Citrus Blvd,Harahan,LA,70123,2023-09-01
+276,Richard,Adams,3375550153,,richard.adams5@example.org,ok,5356 Prytania St,Metairie,LA,70002,2026-07-13
+277,Michelle,Bell,2255550173,,michelle.bell80@example.org,ok,7176 Orleans Ave,New Orleans,LA,70122,2025-10-09
+278,Steven,Cooper,5045550128,,steven.cooper9@example.com,ok,611 Magazine St,Harahan,LA,70123,2026-07-26
+279,Mary,Green,5045550125,,mary.green19@example.org,ok,1483 Banks St,Kenner,LA,70065,2023-11-21
+280,Nicole,Washington,5045550137,,nicole.washington4@example.org,ok,7423 Esplanade Ave,Gretna,LA,70056,2026-10-06
+281,Chris,Pierre,9855550189,,chris.pierre13@example.org,ok,231 Carrollton Ave,New Orleans,LA,70119,2026-07-02
+282,Steven,Johnson,5045550146,,steven.johnson6@example.org,ok,1715 Prytania St,Metairie,LA,70001,2023-07-18
+283,Luis,King,5045550187,,luis.king98@example.net,ok,7318 Freret St,Gretna,LA,70056,2023-11-07
+284,Linda,Miller,9855550179,,linda.miller92@example.org,ok,3362 Prytania St,Metairie,LA,70005,2026-05-04
+285,Nicole,Lewis,5045550113,,nicole.lewis53@example.org,ok,8656 Freret St,Harahan,LA,70123,2024-03-01
+286,Nicole,Bailey,3375550121,,nicole.bailey94@example.org,ok,4618 Esplanade Ave,New Orleans,LA,70119,2025-03-15
+287,Tanya,Pham,5045550159,,tanya.pham70@example.net,ok,9671 Napoleon Ave,River Ridge,LA,70123,2025-08-06
+288,Pierre,Perez,5045550154,,,missing,2722 Louisiana Ave,Kenner,LA,70065,2024-04-23
+289,Thomas,Cox,3375550149,,thomas.cox91@example.org,ok,5135 Jefferson Hwy,Harahan,LA,70123,2024-01-15
+290,Susan,Thibodeaux,3375550102,,susan.thibodeaux71@example.org,ok,9582 Napoleon Ave,Harahan,LA,70123,2023-11-10
+291,Jacques,Miller,2255550156,,jacques.miller9@example.org,ok,3896 Oak St,River Ridge,LA,70123,2023-06-19
+292,Tanya,Evans,2255550182,,tanya.evans6@example.org,ok,427 Magazine St,Metairie,LA,70001,2025-03-08
+293,Michael,Pierre,5045550158,,michael.pierre1@example.org,ok,1015 Prytania St,River Ridge,LA,70123,2023-06-27
+294,Renee,Morris,9855550106,2255550180,renee.morris54@example.net,ok,8200 Tchoupitoulas St,River Ridge,LA,70123,2023-09-11
+295,Ana,Nelson,5045550165,,ana.nelson77@example.org,ok,1489 Belle Chasse Hwy,Gretna,LA,70053,2025-01-21
+296,Nicole,Jones,9855550137,,nicole.jones40@example.com,ok,3685 Esplanade Ave,Kenner,LA,70065,2026-04-17
+297,Matthew,Thibodeaux,3375550107,,matthew.thibodeaux30@example.org,invalid,6279 Magazine St,River Ridge,LA,70123,2023-05-18
+298,Susan,Jones,3375550198,,susan.jones99@example.net,ok,8056 Magazine St,River Ridge,LA,70123,2023-09-21
+299,John,Washington,5045550192,,john.washington71@example.com,ok,4533 Manhattan Blvd,Kenner,LA,70065,2024-12-18
+300,Renee,Williams,3375550192,,renee.williams74@example.com,ok,6574 Oak St,New Orleans,LA,70124,2024-09-05
