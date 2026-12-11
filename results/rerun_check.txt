@@ -1,0 +1,35 @@
++-----+------------+-------------+--------+--------+----------+--------+
+| chk | sheet      | source_rows | loaded | merged | rejected | result |
++-----+------------+-------------+--------+--------+----------+--------+
+| R1  | Clients    |         333 |    300 |     26 |        7 | PASS   |
+| R1  | Pets       |         477 |    452 |     15 |       10 | PASS   |
+| R1  | Bookings   |        3618 |   3551 |     30 |       37 | PASS   |
+| R1  | Sitters    |           6 |      6 |      0 |        0 | PASS   |
+| R1  | Price List |           5 |      5 |      0 |        0 | PASS   |
++-----+------------+-------------+--------+--------+----------+--------+
++--------+---------------------------------------------------------------------------------+-----------+-----------+--------+
+| chk    | check_name                                                                      | expected  | actual    | result |
++--------+---------------------------------------------------------------------------------+-----------+-----------+--------+
+| R2..R6 | R2 booking rows not loaded and not set aside                                    |      0.00 |      0.00 | PASS   |
+| R2..R6 | R2 booking rows counted twice                                                   |      0.00 |      0.00 | PASS   |
+| R2..R6 | R3 typed Total + logged corrections = booking amounts ($)                       | 231991.00 | 231991.00 | PASS   |
+| R2..R6 | R3 rows marked paid in the sheet = payments loaded                              |   3011.00 |   3011.00 | PASS   |
+| R2..R6 | R3 payments total = amounts of the paid bookings ($)                            | 196471.00 | 196471.00 | PASS   |
+| R2..R6 | R4 loaded bookings whose client/date/service/sitter/price differ from the sheet |      0.00 |      0.00 | PASS   |
+| R2..R6 | R5 clients whose booking count differs (sheet vs database)                      |      0.00 |      0.00 | PASS   |
+| R2..R6 | R6 bookings with no pet                                                         |      0.00 |      0.00 | PASS   |
+| R2..R6 | R6 booking pets that belong to another client                                   |      0.00 |      0.00 | PASS   |
+| R2..R6 | R6 bookings paid more than their amount                                         |      0.00 |      0.00 | PASS   |
+| R2..R6 | R6 clients without a current phone in client_phone                              |      0.00 |      0.00 | PASS   |
++--------+---------------------------------------------------------------------------------+-----------+-----------+--------+
++-----+--------------------------------------------------------------+---------------+-------------------+--------+
+| chk | check_name                                                   | runs_compared | different_results | result |
++-----+--------------------------------------------------------------+---------------+-------------------+--------+
+| R7  | last two runs gave identical tables (row counts + checksums) |             2 |                 1 | PASS   |
++-----+--------------------------------------------------------------+---------------+-------------------+--------+
++--------+--------------+-----------+---------+---------------------------+
+| run_id | cutover_date | status    | seconds | booking_rows_and_checksum |
++--------+--------------+-----------+---------+---------------------------+
+|      1 | 2026-12-01   | succeeded |   9.469 | [3551, 402468439]         |
+|      2 | 2026-12-01   | succeeded |   2.375 | [3551, 402468439]         |
++--------+--------------+-----------+---------+---------------------------+

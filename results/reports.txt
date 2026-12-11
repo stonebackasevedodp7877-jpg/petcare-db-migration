@@ -1,0 +1,96 @@
++---------+-------------+-------------+------------+
+| service | billed_2025 | billed_2026 | change_pct |
++---------+-------------+-------------+------------+
+| BOARD   |    20990.00 |    55150.00 |      162.7 |
+| DROPIN  |     5338.00 |    10578.00 |       98.2 |
+| HOUSE   |    17478.00 |    36616.00 |      109.5 |
+| WALK30  |    11895.00 |    23458.00 |       97.2 |
+| WALK60  |     8308.00 |    12132.00 |       46.0 |
+| NULL    |    64009.00 |   137934.00 |      115.5 |
++---------+-------------+-------------+------------+
++-----------------+------------+
+| clients_who_owe | total_owed |
++-----------------+------------+
+|              90 |   12835.00 |
++-----------------+------------+
++-----------+------------------+--------------------+---------+---------+-------------+----------------+
+| client_id | client           | completed_bookings | billed  | paid    | balance_due | last_completed |
++-----------+------------------+--------------------+---------+---------+-------------+----------------+
+|        19 | Kevin Washington |                  9 | 1695.00 |  539.00 |     1156.00 | 2026-12-07     |
+|       168 | Barbara Scott    |                  1 |  765.00 |    0.00 |      765.00 | 2026-11-29     |
+|       285 | Amanda Hall      |                 10 | 2576.00 | 1896.00 |      680.00 | 2026-12-05     |
+|       237 | John Mitchell    |                  6 | 1276.00 |  722.00 |      554.00 | 2026-12-02     |
+|       144 | Renee Lewis      |                 40 | 2953.00 | 2413.00 |      540.00 | 2026-11-28     |
+|       291 | Thomas Hall      |                 39 | 1606.00 | 1071.00 |      535.00 | 2026-11-29     |
+|       145 | Michelle Howard  |                  3 |  990.00 |  495.00 |      495.00 | 2026-11-19     |
+|       215 | Jacques Collins  |                  4 | 1320.00 |  825.00 |      495.00 | 2026-11-06     |
+|        70 | Renee Morris     |                  5 | 1522.00 | 1082.00 |      440.00 | 2026-12-04     |
+|       173 | Tran Washington  |                  4 | 1265.00 |  880.00 |      385.00 | 2026-07-04     |
++-----------+------------------+--------------------+---------+---------+-------------+----------------+
++--------+---------------+----------+--------+--------+----------+-----------------+
+| sitter | name          | bookings | visits | nights | billed   | pct_of_bookings |
++--------+---------------+----------+--------+--------+----------+-----------------+
+| TL     | Tyler Landry  |      416 |    363 |    293 | 29146.00 |            21.0 |
+| MR     | Marisol Reyes |      399 |    343 |    301 | 27767.00 |            20.1 |
+| AN     | An Nguyen     |      398 |    350 |    273 | 26582.00 |            20.1 |
+| KB     | Keisha Brown  |      394 |    352 |    239 | 23961.00 |            19.8 |
+| JD     | Jamie Dupre   |      378 |    326 |    335 | 30478.00 |            19.0 |
++--------+---------------+----------+--------+--------+----------+-----------------+
++------------------+------+---------+
+| bookings_at_risk | pets | clients |
++------------------+------+---------+
+|               29 |   14 |      14 |
++------------------+------+---------+
++------------+---------+------------------+----------+---------+------------+---------------------------------+
+| start_date | service | client           | pet      | vaccine | expires_on | problem                         |
++------------+---------+------------------+----------+---------+------------+---------------------------------+
+| 2026-12-01 | WALK30  | Linda Garcia     | Bear     | RABIES  | 2026-03-21 | expires before the booking ends |
+| 2026-12-02 | WALK30  | Matthew Howard   | Pepper   | RABIES  | 2026-07-19 | expires before the booking ends |
+| 2026-12-03 | WALK30  | Celeste Nelson   | Scout    | RABIES  | NULL       | no record                       |
+| 2026-12-03 | WALK30  | Nicole Jones     | Rocky    | RABIES  | 2025-05-26 | expires before the booking ends |
+| 2026-12-04 | WALK30  | Ethan Smith      | Max      | RABIES  | NULL       | no record                       |
+| 2026-12-06 | WALK30  | Matthew Howard   | Pepper   | RABIES  | 2026-07-19 | expires before the booking ends |
+| 2026-12-06 | WALK30  | Remy King        | Koda     | RABIES  | 2026-07-28 | expires before the booking ends |
+| 2026-12-09 | WALK30  | Celeste Nelson   | Scout    | RABIES  | NULL       | no record                       |
+| 2026-12-11 | BOARD   | Richard Adams    | Toby     | RABIES  | 2026-03-22 | expires before the booking ends |
+| 2026-12-12 | WALK60  | Charles Williams | Remy     | RABIES  | 2026-05-28 | expires before the booking ends |
+| 2026-12-13 | DROPIN  | Carol Carter     | Bijou    | RABIES  | NULL       | no record                       |
+| 2026-12-13 | DROPIN  | Monique Mitchell | Midnight | RABIES  | NULL       | no record                       |
+| 2026-12-14 | WALK60  | Andre Young      | Max      | RABIES  | 2026-01-26 | expires before the booking ends |
+| 2026-12-14 | BOARD   | Andre Young      | Max      | RABIES  | 2026-01-26 | expires before the booking ends |
+| 2026-12-14 | DROPIN  | Carol Carter     | Bijou    | RABIES  | NULL       | no record                       |
++------------+---------+------------------+----------+---------+------------+---------------------------------+
++---------+------------------+---------------------+
+| service | flagged_bookings | pct_of_that_service |
++---------+------------------+---------------------+
+| WALK30  |              134 |                 8.1 |
+| DROPIN  |               81 |                 9.2 |
+| BOARD   |               32 |                10.8 |
+| WALK60  |               20 |                 3.3 |
+| HOUSE   |               16 |                14.2 |
++---------+------------------+---------------------+
++-------------+---------+-----------------------------+-----------------+
+| city        | clients | completed_bookings_last_12m | billed_last_12m |
++-------------+---------+-----------------------------+-----------------+
+| New Orleans |      57 |                         413 |        23109.00 |
+| Gretna      |      56 |                         444 |        29052.00 |
+| Harahan     |      56 |                         327 |        21192.00 |
+| Metairie    |      47 |                         412 |        30918.00 |
+| River Ridge |      43 |                         311 |        23351.00 |
+| Kenner      |      41 |                         228 |        17675.00 |
++-------------+---------+-----------------------------+-----------------+
++----------+----------+---------------+-------+
+| sheet    | action   | rows_affected | rules |
++----------+----------+---------------+-------+
+| Clients  | REJECTED |             7 |     3 |
+| Clients  | MERGED   |            26 |     2 |
+| Clients  | FLAGGED  |             6 |     1 |
+| Pets     | REJECTED |            10 |     2 |
+| Pets     | MERGED   |            15 |     1 |
+| Pets     | FIXED    |            88 |     1 |
+| Pets     | FLAGGED  |           101 |     3 |
+| Bookings | REJECTED |            37 |     8 |
+| Bookings | MERGED   |            30 |     1 |
+| Bookings | FIXED    |           187 |     3 |
+| Bookings | FLAGGED  |           499 |     2 |
++----------+----------+---------------+-------+

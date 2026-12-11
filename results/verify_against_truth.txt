@@ -1,0 +1,8 @@
+PASS  row counts per table (9 checked)
+PASS  clients (name, e-mail, address, first seen, old phone numbers) (300 checked)
+PASS  pets (species, breed, birthday, weight within 0.1 lb after kg conversion, sex, fixed, 3 vaccines) (452 checked)
+PASS  bookings (dates, nights/visits, price, status, sitter, pets, payment) (3551 checked)
+PASS  money: completed bookings billed and payments received (2 checked)
+PASS  exception log finds exactly the problems put into the workbook (27 checked)
+
+ALL CHECKS PASSED

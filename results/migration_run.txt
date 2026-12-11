@@ -1,0 +1,36 @@
++--------+-----------+---------+-------------------+
+| run_id | status    | seconds | exceptions_logged |
++--------+-----------+---------+-------------------+
+|      1 | succeeded |   9.469 |              1006 |
++--------+-----------+---------+-------------------+
++----------+----------+----------------------+------+
+| sheet    | action   | rule_code            | rows |
++----------+----------+----------------------+------+
+| Clients  | REJECTED | C_BLANK              |    2 |
+| Clients  | REJECTED | C_NO_CONTACT         |    3 |
+| Clients  | REJECTED | C_TEST               |    2 |
+| Clients  | MERGED   | C_DUP_EMAIL          |    6 |
+| Clients  | MERGED   | C_DUP_PHONE          |   20 |
+| Clients  | FLAGGED  | C_BAD_EMAIL          |    6 |
+| Pets     | REJECTED | P_BAD_SPECIES        |    2 |
+| Pets     | REJECTED | P_NO_OWNER           |    8 |
+| Pets     | MERGED   | P_DUP                |   15 |
+| Pets     | FIXED    | P_KG_CONVERTED       |   88 |
+| Pets     | FLAGGED  | P_APPROX_BIRTH       |   54 |
+| Pets     | FLAGGED  | P_BAD_DATE           |   28 |
+| Pets     | FLAGGED  | P_BAD_VAX_DATE       |   19 |
+| Bookings | REJECTED | B_BAD_DATE           |    4 |
+| Bookings | REJECTED | B_BAD_PRICE          |    3 |
+| Bookings | REJECTED | B_END_BEFORE_START   |    6 |
+| Bookings | REJECTED | B_SPECIES_SERVICE    |    3 |
+| Bookings | REJECTED | B_TEST               |    2 |
+| Bookings | REJECTED | B_UNKNOWN_CLIENT     |    7 |
+| Bookings | REJECTED | B_UNKNOWN_PET        |    9 |
+| Bookings | REJECTED | B_UNKNOWN_SITTER     |    3 |
+| Bookings | MERGED   | B_DUP_ROW            |   30 |
+| Bookings | FIXED    | B_QTY_DERIVED        |   16 |
+| Bookings | FIXED    | B_STATUS_INFERRED    |  113 |
+| Bookings | FIXED    | B_TOTAL_RECALC       |   58 |
+| Bookings | FLAGGED  | B_PRICE_NOT_LIST     |  216 |
+| Bookings | FLAGGED  | B_RABIES_NOT_CURRENT |  283 |
++----------+----------+----------------------+------+

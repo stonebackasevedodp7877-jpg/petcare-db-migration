@@ -1,0 +1,75 @@
++-----------------+------+------------+------+------------+------+-------------+------------------+
+| test_start_date | dog  | dog_client | cat  | cat_client | dog2 | dog2_client | unvaccinated_dog |
++-----------------+------+------------+------+------------+------+-------------+------------------+
+| 2027-01-10      |    2 |        119 |    1 |        164 |    3 |         135 |                6 |
++-----------------+------+------------+------+------------+------+-------------+------------------+
++---------+--------------------------------------------------------------------+----------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+--------+
+| test_no | test                                                               | expected                         | got                                                                                                                                                                                             | result |
++---------+--------------------------------------------------------------------+----------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+--------+
+|       1 | valid 3-night boarding for a vaccinated dog                        | OK                               | OK                                                                                                                                                                                              | PASS   |
+|       2 | client that does not exist                                         | client not found                 | Booking refused: client not found                                                                                                                                                               | PASS   |
+|       3 | service code that does not exist                                   | unknown service code             | Booking refused: unknown service code                                                                                                                                                           | PASS   |
+|       4 | start date in the past                                             | start date is in the past        | Booking refused: start date is in the past                                                                                                                                                      | PASS   |
+|       5 | two walks typed as one visit                                       | quantity must be                 | Booking refused: quantity must be 1 per visit, or 1+ nights                                                                                                                                     | PASS   |
+|       6 | sitter who left the business                                       | not employed                     | Booking refused: sitter not employed on those dates                                                                                                                                             | PASS   |
+|       7 | pet that belongs to another client                                 | belongs to another client        | Booking refused: a pet is missing or belongs to another client                                                                                                                                  | PASS   |
+|       8 | dog walk booked for a cat                                          | not offered for this kind of pet | Booking refused: service not offered for this kind of pet                                                                                                                                       | PASS   |
+|       9 | dog without a current rabies record                                | needs a current Rabies           | Booking refused: Toby needs a current Rabies record                                                                                                                                             | PASS   |
+|      10 | house-sitting 5 nights (sitter MR)                                 | OK                               | OK                                                                                                                                                                                              | PASS   |
+|      11 | same sitter at a second house on overlapping nights                | already has a house-sitting job  | Booking refused: sitter already has a house-sitting job on those nights                                                                                                                         | PASS   |
+|      12 | same nights with a different sitter (TL) is fine                   | OK                               | OK                                                                                                                                                                                              | PASS   |
+|      13 | payment before the booking is completed (trigger)                  | not completed                    | Payment refused: the booking is not completed                                                                                                                                                   | PASS   |
+|      14 | complete the boarding booking                                      | OK                               | OK                                                                                                                                                                                              | PASS   |
+|      15 | complete the same booking twice                                    | Only a scheduled booking         | Only a scheduled booking can be completed                                                                                                                                                       | PASS   |
+|      16 | payment method that is not accepted                                | unknown payment method           | Payment refused: unknown payment method                                                                                                                                                         | PASS   |
+|      17 | pay part of it ($100)                                              | OK                               | OK                                                                                                                                                                                              | PASS   |
+|      18 | pay more than the $65 still owed                                   | more than the amount still owed  | Payment refused: more than the amount still owed                                                                                                                                                | PASS   |
+|      19 | pay the rest ($65)                                                 | OK                               | OK                                                                                                                                                                                              | PASS   |
+|      20 | direct insert: pet of another client into a booking (composite FK) | foreign key constraint fails     | Cannot add or update a child row: a foreign key constraint fails (`petcare`.`booking_pet`, CONSTRAINT `fk_bp_pet` FOREIGN KEY (`pet_id`, `client_id`) REFERENCES `pet` (`pet_id`, `client_id`)) | PASS   |
+|      21 | direct insert: booking that ends before it starts (CHECK)          | is violated                      | Check constraint 'ck_booking_dates' is violated.                                                                                                                                                | PASS   |
+|      22 | direct insert: second client with the same phone (UNIQUE)          | Duplicate entry                  | Duplicate entry '9855550159' for key 'client.uq_client_phone'                                                                                                                                   | PASS   |
+|      23 | direct insert: payment of $0 (CHECK)                               | is violated                      | Check constraint 'ck_payment_amount' is violated.                                                                                                                                               | PASS   |
++---------+--------------------------------------------------------------------+----------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+--------+
++-----------------------------------+--------------+-------------------+--------------+-------------------+--------+
+| check_name                        | new_bookings | expected_bookings | new_payments | expected_payments | result |
++-----------------------------------+--------------+-------------------+--------------+-------------------+--------+
+| refused calls left nothing behind |            3 |                 3 |            2 |                 2 | PASS   |
++-----------------------------------+--------------+-------------------+--------------+-------------------+--------+
++---------------------------------+
+| summary                         |
++---------------------------------+
+| 23 of 23 procedure tests passed |
++---------------------------------+
++------------+------------+------------+---------+------------------------+--------+-----------+--------+-------------+
+| booking_id | start_date | end_date   | service | pets                   | amount | status    | paid   | balance_due |
++------------+------------+------------+---------+------------------------+--------+-----------+--------+-------------+
+|          2 | 2025-01-03 | 2025-01-03 | WALK30  | Charlie, Oliver, Ziggy |  25.00 | Completed |  25.00 |        0.00 |
+|         85 | 2025-01-31 | 2025-01-31 | WALK30  | Charlie, Oliver, Ziggy |  25.00 | Completed |  25.00 |        0.00 |
+|        225 | 2025-03-21 | 2025-03-21 | WALK30  | Charlie, Oliver, Ziggy |  25.00 | Completed |  25.00 |        0.00 |
+|        250 | 2025-03-27 | 2025-03-27 | WALK30  | Oliver                 |  25.00 | Completed |  25.00 |        0.00 |
+|        295 | 2025-04-11 | 2025-04-11 | WALK30  | Charlie                |  25.00 | Completed |  25.00 |        0.00 |
+|        303 | 2025-04-14 | 2025-04-14 | WALK30  | Charlie, Oliver, Ziggy |  25.00 | Completed |  25.00 |        0.00 |
+|        385 | 2025-05-05 | 2025-05-05 | WALK30  | Charlie, Oliver, Ziggy |  25.00 | Completed |  25.00 |        0.00 |
+|        558 | 2025-07-14 | 2025-07-14 | WALK30  | Charlie, Oliver, Ziggy |  25.00 | Completed |  25.00 |        0.00 |
+|        588 | 2025-07-23 | 2025-07-23 | WALK30  | Oliver                 |  25.00 | Completed |  25.00 |        0.00 |
+|        599 | 2025-07-26 | 2025-07-28 | BOARD   | Charlie, Oliver, Ziggy | 110.00 | Completed | 110.00 |        0.00 |
+|        604 | 2025-07-27 | 2025-07-27 | WALK30  | Charlie                |  25.00 | Completed |  25.00 |        0.00 |
+|        773 | 2025-09-11 | 2025-09-11 | WALK30  | Oliver                 |  25.00 | Completed |  25.00 |        0.00 |
+|       1326 | 2026-01-20 | 2026-01-20 | WALK30  | Charlie                |  25.00 | Completed |  25.00 |        0.00 |
+|       1471 | 2026-02-21 | 2026-02-21 | WALK30  | Charlie, Oliver, Ziggy |  25.00 | Completed |  25.00 |        0.00 |
+|       1491 | 2026-02-25 | 2026-02-25 | WALK30  | Charlie                |  25.00 | Completed |  25.00 |        0.00 |
+|       1500 | 2026-02-27 | 2026-02-27 | WALK30  | Charlie, Oliver, Ziggy |  25.00 | Completed |  25.00 |        0.00 |
+|       1563 | 2026-03-09 | 2026-03-09 | WALK30  | Charlie, Oliver, Ziggy |  25.00 | Completed |  25.00 |        0.00 |
+|       1576 | 2026-03-13 | 2026-03-13 | WALK30  | Oliver                 |  25.00 | Completed |  25.00 |        0.00 |
+|       1666 | 2026-04-01 | 2026-04-01 | WALK30  | Ziggy                  |  25.00 | Completed |  25.00 |        0.00 |
+|       1738 | 2026-04-15 | 2026-04-15 | WALK30  | Charlie, Oliver, Ziggy |  25.00 | Completed |  25.00 |        0.00 |
+|       2482 | 2026-08-20 | 2026-08-20 | WALK30  | Charlie, Oliver, Ziggy |  22.00 | Completed |  22.00 |        0.00 |
+|       2701 | 2026-09-20 | 2026-09-20 | WALK30  | Charlie, Oliver, Ziggy |  25.00 | Completed |  25.00 |        0.00 |
+|       3279 | 2026-11-29 | 2026-11-29 | WALK30  | Charlie, Oliver, Ziggy |  25.00 | Completed |   0.00 |       25.00 |
+|       3552 | 2027-01-10 | 2027-01-13 | BOARD   | Oliver                 | 165.00 | Completed | 165.00 |        0.00 |
++------------+------------+------------+---------+------------------------+--------+-----------+--------+-------------+
++-------------------+--------------------+--------+--------+-------------+
+| client            | completed_bookings | billed | paid   | balance_due |
++-------------------+--------------------+--------+--------+-------------+
+| Amanda Thibodeaux |                 24 | 822.00 | 797.00 |       25.00 |
++-------------------+--------------------+--------+--------+-------------+
