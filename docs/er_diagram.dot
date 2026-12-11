@@ -1,0 +1,88 @@
+// ER diagram for the petcare database. Render: dot -Tpng er_diagram.dot -o er_diagram.png
+digraph petcare {
+  graph [rankdir=LR, fontname="Helvetica", nodesep=0.5, ranksep=0.9, bgcolor="white"];
+  node  [shape=plain, fontname="Helvetica", fontsize=10];
+  edge  [fontname="Helvetica", fontsize=9, color="#555555", arrowhead=crow, arrowtail=tee, dir=both];
+
+  client [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="4">
+    <tr><td bgcolor="#1f4e79"><font color="white"><b>client</b></font></td></tr>
+    <tr><td align="left"><b>client_id</b> PK</td></tr>
+    <tr><td align="left">first_name, last_name</td></tr>
+    <tr><td align="left">phone UNIQUE (current)</td></tr>
+    <tr><td align="left">email UNIQUE</td></tr>
+    <tr><td align="left">street, city, state, zip</td></tr>
+    <tr><td align="left">client_since</td></tr></table>>];
+
+  client_phone [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="4">
+    <tr><td bgcolor="#1f4e79"><font color="white"><b>client_phone</b></font></td></tr>
+    <tr><td align="left"><b>phone</b> PK</td></tr>
+    <tr><td align="left">client_id FK</td></tr>
+    <tr><td align="left">is_current</td></tr></table>>];
+
+  pet [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="4">
+    <tr><td bgcolor="#1f4e79"><font color="white"><b>pet</b></font></td></tr>
+    <tr><td align="left"><b>pet_id</b> PK</td></tr>
+    <tr><td align="left">client_id FK</td></tr>
+    <tr><td align="left">name (unique per client)</td></tr>
+    <tr><td align="left">species Dog/Cat, breed</td></tr>
+    <tr><td align="left">birth_date, birth_date_is_estimate</td></tr>
+    <tr><td align="left">weight_lb, sex, is_fixed</td></tr></table>>];
+
+  pet_vaccination [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="4">
+    <tr><td bgcolor="#1f4e79"><font color="white"><b>pet_vaccination</b></font></td></tr>
+    <tr><td align="left"><b>pet_id, vaccine_id</b> PK, FKs</td></tr>
+    <tr><td align="left">expires_on</td></tr></table>>];
+
+  vaccine [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="4">
+    <tr><td bgcolor="#7f7f7f"><font color="white"><b>vaccine</b></font></td></tr>
+    <tr><td align="left"><b>vaccine_id</b> PK</td></tr>
+    <tr><td align="left">code, name</td></tr>
+    <tr><td align="left">required_for_all</td></tr>
+    <tr><td align="left">required_for_boarding</td></tr></table>>];
+
+  booking [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="4">
+    <tr><td bgcolor="#1f4e79"><font color="white"><b>booking</b></font></td></tr>
+    <tr><td align="left"><b>booking_id</b> PK</td></tr>
+    <tr><td align="left">client_id, service_id, staff_id FKs</td></tr>
+    <tr><td align="left">start_date, end_date</td></tr>
+    <tr><td align="left">quantity, unit_price</td></tr>
+    <tr><td align="left">amount (generated)</td></tr>
+    <tr><td align="left">status</td></tr>
+    <tr><td align="left">legacy_booking_no, legacy_source_row</td></tr></table>>];
+
+  booking_pet [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="4">
+    <tr><td bgcolor="#1f4e79"><font color="white"><b>booking_pet</b></font></td></tr>
+    <tr><td align="left"><b>booking_id, pet_id</b> PK</td></tr>
+    <tr><td align="left">client_id (in both composite FKs)</td></tr></table>>];
+
+  payment [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="4">
+    <tr><td bgcolor="#1f4e79"><font color="white"><b>payment</b></font></td></tr>
+    <tr><td align="left"><b>payment_id</b> PK</td></tr>
+    <tr><td align="left">booking_id FK</td></tr>
+    <tr><td align="left">paid_on, amount, method</td></tr></table>>];
+
+  service [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="4">
+    <tr><td bgcolor="#7f7f7f"><font color="white"><b>service</b></font></td></tr>
+    <tr><td align="left"><b>service_id</b> PK</td></tr>
+    <tr><td align="left">code UNIQUE, name</td></tr>
+    <tr><td align="left">unit visit/night, list_price</td></tr>
+    <tr><td align="left">allows_dogs, allows_cats</td></tr></table>>];
+
+  staff [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="4">
+    <tr><td bgcolor="#7f7f7f"><font color="white"><b>staff</b></font></td></tr>
+    <tr><td align="left"><b>staff_id</b> PK</td></tr>
+    <tr><td align="left">initials UNIQUE, name</td></tr>
+    <tr><td align="left">hired_on, left_on</td></tr>
+    <tr><td align="left">is_active (generated)</td></tr></table>>];
+
+  client -> client_phone [label="1 : many"];
+  client -> pet          [label="owns"];
+  client -> booking      [label="books"];
+  pet -> pet_vaccination;
+  vaccine -> pet_vaccination;
+  booking -> booking_pet [label="covers"];
+  pet -> booking_pet;
+  booking -> payment     [label="paid by"];
+  service -> booking;
+  staff -> booking       [label="does"];
+}
